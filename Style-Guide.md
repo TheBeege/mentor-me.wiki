@@ -3,3 +3,8 @@ See this Kuler page: https://color.adobe.com/Garden-swimming-pool-color-theme-31
 You can mouse over each color to get its hex code.
 
 # Visual Style
+A final style is currently undecided, but these style guides are interesting:
+http://forge.dosomething.org/
+http://style.import.io/design/
+
+Beege only has a minor design background. Others are more than welcome to make suggestions
